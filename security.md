@@ -151,4 +151,4 @@ and a missing Visual C++ runtime.
 
 ---
 
-*Fortnite · Updated 2026-12-13 · Shared under the MIT License*
+*Fortnite · Updated 2026-12-14 · Shared under the MIT License*
